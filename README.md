@@ -15,3 +15,14 @@
 <p align="center">
   Projects, publications, and writing → <a href="https://uiseoya.com"><b>uiseoya.com</b></a>
 </p>
+
+### Selected projects
+
+- [gumiho](https://github.com/euisuh/gumiho): benchmark for indirect prompt injection in tool-using LLM agents.
+- [cheoyong](https://github.com/euisuh/cheoyong): policy layer for LLM agent tool calls (allow, deny, rate-limit, escalate, audit).
+- [modelscan-eval](https://github.com/euisuh/modelscan-eval): meta-benchmark of static ML supply-chain scanners on a labeled synthetic malicious-model corpus.
+- [CVEFixesUtil](https://github.com/euisuh/CVEFixesUtil): public CVEfixes dataset processor for vulnerability research and code-LLM security analysis.
+- [nginx-proxy-manager-mcp](https://github.com/euisuh/nginx-proxy-manager-mcp): MCP server for Nginx Proxy Manager with dry-run previews and a read-only mode.
+- [caddy-mcp](https://github.com/euisuh/caddy-mcp): MCP server for safely inspecting and operating Caddy via its admin API.
+- [korail-watch](https://github.com/euisuh/korail-watch): cautious Korail reservation watcher with Telegram alerts; never pays, rate-limited, offline-tested.
+- [hanja-trainer](https://github.com/euisuh/hanja-trainer): trilingual (KR/JP/CN) hanja/kanji/hanzi spaced-repetition trainer.
