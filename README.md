@@ -1,6 +1,6 @@
 # Euisuh Jeong
 
-Staff Sergeant, Republic of Korea Air Force (AI-Based Technology Team). CMU CS '22. Published in KOSAP and KSMI; aiXamine founding member at QCRI.
+AI/ML research engineer in the Republic of Korea Air Force (2025 to 2026), research engineer at QCRI on aiXamine (2023 to 2025), software engineer at KARTY (2022 to 2023). B.S. CS, Carnegie Mellon; M.S. Data Science and Engineering, HBKU. Papers in KOSAP; extended abstract at KSMI 2026.
 
 [Website](https://uiseoya.com) · [LinkedIn](https://linkedin.com/in/euisuh) · [Hugging Face](https://huggingface.co/euisuh) · euisuh.jeong@gmail.com
 
